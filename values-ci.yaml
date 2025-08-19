@@ -1,0 +1,7 @@
+appName: projectci
+image:
+  repository: khainxphuthai/projectci_ubuntu
+  tag: 5c2ff054
+service:
+  port: 5000
+  nodePort: 30151
