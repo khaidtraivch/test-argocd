@@ -1,7 +1,8 @@
 appName: waf-app
 image:
   repository: khainxphuthai/flask_waf
-  tag: v1
+  tag: latest
+  pullPolicy: Always
 service:
   port: 5000
   nodePort: 30150

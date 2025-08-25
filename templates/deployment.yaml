@@ -13,9 +13,10 @@ spec:
       {{- include "my-app.selectorLabels" . | nindent 6 }}
   template:
     metadata:
-      {{- with .Values.podAnnotations }}
       annotations:
-        {{- toYaml . | nindent 8 }}
+        redeploy-timestamp: "{{ now | unixEpoch }}"
+        {{- with .Values.podAnnotations }}
+        {{- toYaml . | nindent 6 }}
       {{- end }}
       labels:
         {{- include "my-app.labels" . | nindent 8 }}
